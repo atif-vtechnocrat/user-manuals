@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eat & Repeat User Manuals</title>
+    <meta
+      name="description"
+      content="A simple landing page for the Eat & Repeat EPOS delivery and rider app manuals."
+    />
+    <style>
+      :root {
+        --bg: #f5f7fb;
+        --surface: #ffffff;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --accent: #2563eb;
+        --accent-2: #16a34a;
+        --border: #e5e7eb;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--text);
+        background: linear-gradient(135deg, #f8fbff 0%, var(--bg) 100%);
+      }
+
+      .page {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 32px 20px 48px;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, #0f172a, #2563eb);
+        color: white;
+        border-radius: 24px;
+        padding: 36px 28px;
+        box-shadow: 0 14px 34px rgba(37, 99, 235, 0.18);
+      }
+
+      .hero h1 {
+        margin: 0 0 10px;
+        font-size: clamp(1.8rem, 3vw, 2.6rem);
+      }
+
+      .hero p {
+        margin: 0;
+        max-width: 700px;
+        opacity: 0.95;
+        font-size: 1.05rem;
+      }
+
+      .grid {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 24px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 24px;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+      }
+
+      .card h2 {
+        margin-top: 0;
+        margin-bottom: 8px;
+        font-size: 1.2rem;
+      }
+
+      .card p {
+        color: var(--muted);
+        margin-top: 0;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 0.84rem;
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+
+      .badge.epos {
+        background: #dbeafe;
+        color: #1d4ed8;
+      }
+
+      .badge.rider {
+        background: #dcfce7;
+        color: #166534;
+      }
+
+      .card a {
+        display: inline-block;
+        margin-top: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .card a:hover {
+        color: #1d4ed8;
+      }
+
+      .footer {
+        text-align: center;
+        color: var(--muted);
+        margin-top: 24px;
+        font-size: 0.95rem;
+      }
+
+      @media (max-width: 760px) {
+        .grid { grid-template-columns: 1fr; }
+        .page { padding: 20px 14px 32px; }
+        .hero { padding: 28px 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <h1>Eat & Repeat User Manuals</h1>
+        <p>Choose the guide you need for delivery operations or rider app usage.</p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <span class="badge epos">EPOS Admin</span>
+          <h2>Delivery & Driver Assignment</h2>
+          <p>Learn how to assign delivery orders to drivers from the admin panel.</p>
+          <a href="eat-and-repeat-epos-admin-rider.html">Open manual →</a>
+        </article>
+
+        <article class="card">
+          <span class="badge rider">Rider App</span>
+          <h2>Rider App User Guide</h2>
+          <p>Helpful steps for logging in, delivering orders, and checking delivery history.</p>
+          <a href="eat-and-repeat-rider-app.html">Open manual →</a>
+        </article>
+      </section>
+
+      <p class="footer">Simple access to all available user guides.</p>
+    </main>
+  </body>
+</html>
